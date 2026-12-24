@@ -1,0 +1,6 @@
+# Dataset
+data/*.csv
+
+# Python generated files
+__pycache__/
+*.pyc
