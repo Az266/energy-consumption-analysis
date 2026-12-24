@@ -234,6 +234,7 @@ class EnergyAnalysis:
         plt.ylabel("Average Energy per Half-Hour (kWh)")
         plt.xticks(rotation=70)
         plt.tight_layout()
+        plt.savefig("../images/weekly_energy.png")
         plt.show()
 
         df["time"] = df["datetime"].dt.strftime("%H:%M")
@@ -245,6 +246,7 @@ class EnergyAnalysis:
         plt.ylabel("Average Energy per Half-Hour (kWh)")
         plt.xticks(average_energy_per_time.index[::4], rotation=50)
         plt.tight_layout()
+        plt.savefig("../images/hourly_energy.png")
         plt.show()
 
 
@@ -259,6 +261,7 @@ class EnergyAnalysis:
         plt.ylabel("Average Energy per Half-Hour (kWh)")
         plt.xticks(rotation=50)
         plt.tight_layout()
+        plt.savefig("../images/monthly_energy.png")
         plt.show()
 
         #consumption box plot
@@ -271,6 +274,7 @@ class EnergyAnalysis:
         plt.ylabel("Energy (kWh)")
 
         plt.tight_layout()
+        plt.savefig("../images/energy_outliers.png")
         plt.show()
 if __name__ == "__main__":
 
